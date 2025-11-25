@@ -1,0 +1,62 @@
+[
+    {
+        "description": "Lab Record",
+        "due_date": "2025-10-24",
+        "priority": "medium",
+        "completed": false
+    },
+    {
+        "description": "Records",
+        "due_date": "2025-10-24",
+        "priority": "low",
+        "completed": true
+    },
+    {
+        "description": "Internships",
+        "due_date": "2025-10-29",
+        "priority": "high",
+        "completed": true
+    },
+    {
+        "description": "Internships",
+        "due_date": "2025-10-29",
+        "priority": "high",
+        "completed": true
+    },
+    {
+        "description": "FSD Project",
+        "due_date": "2025-10-30",
+        "priority": "high",
+        "completed": true
+    },
+    {
+        "description": "Python FSD",
+        "due_date": "2025-10-30",
+        "priority": "HIGH",
+        "completed": false
+    },
+    {
+        "description": "Assignments",
+        "due_date": "2025-11-01",
+        "priority": "low",
+        "completed": true
+    },
+    {
+        "description": "Assignments",
+        "due_date": "2025-11-01",
+        "priority": "low",
+        "completed": true
+    },
+    {
+        "description": "Exams",
+        "due_date": "2025-11-17",
+        "priority": "medium",
+        "completed": false
+    },
+    {
+        "description": "Exams",
+        "due_date": "2025-11-17",
+        "priority": "medium",
+        "completed": false
+    }
+]
